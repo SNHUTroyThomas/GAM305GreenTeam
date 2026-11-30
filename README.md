@@ -2,9 +2,9 @@
 ### Team Formation and Project Design 
 | Student Name - Role/Contributer |
 | -- |
-| Troy - Programmer, Git Manager |
-| Daylen - Programmer, Level Design |
-| Andrew - ------------------------- |
+| Troy - UI Programmer, Technical Git Manager |
+| Daylen - Lead Programmer |
+| Andrew - Level Designer |
 
 ## Game Name - TBD
 
